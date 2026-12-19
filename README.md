@@ -1,1 +1,1 @@
-please put all the png in a file call photo
+please put all the png in a file call photos
